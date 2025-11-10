@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quản lý Key & Chức năng</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section id="login-section">
+    <h2>Đăng nhập key</h2>
+    <input type="text" id="key-input" placeholder="Nhập key (vd: NARU-30m, NARU-1D, NARU-1M, NARU-1Y)" autocomplete="off"/>
+    <button id="btn-validate" class="rainbow-blink">Xác nhận</button>
+  </section>
+
+  <section id="status-section" class="hidden">
+    <h2>Trạng thái</h2>
+    Key: <span id="key-status">OFFLINE</span>
+    &nbsp;&nbsp; Thời gian còn lại: <span id="countdown">00:00:00</span>
+  </section>
+
+  <section id="functions-section" class="hidden">
+    <h2>Chức năng</h2>
+    <label><input type="checkbox" data-func="aimbot" disabled /> Aimbot</label>
+    <label><input type="checkbox" data-func="headshot" disabled /> Headshot</label>
+    <label><input type="checkbox" data-func="speed" disabled /> Tăng tốc</label>
+    <label><input type="checkbox" data-func="anti-cheat" disabled /> Chống cheat</label>
+    <button id="btn-logout" class="rainbow-blink">Đăng xuất</button>
+    <button id="btn-open-ff" class="rainbow-blink">Mở Free Fire</button>
+  </section>
+
+  <div id="bubble-container"></div>
+
+  <pre id="log"></pre>
+
+  <script src="script.js"></script>
+</body>
+</html>
